@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-07 14:59 IST",
+  "generated_at": "2026-12-07 23:47 IST",
   "generated_date": "07 Dec 2026",
-  "scan_mode": "AFTER_CLOSE",
+  "scan_mode": "DURING_MARKET",
   "scan_logic": "AFTER_CLOSE: tomorrow CPR (today OHLC) inside today CPR (yesterday OHLC) | DURING_MARKET: today CPR (yesterday OHLC) inside yesterday CPR (day-before-yesterday OHLC)",
   "total_stocks": 293,
   "stocks": [
@@ -58,13 +58,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          1382.7,
           1374.93,
           1352.37,
           1342.2,
-          1336.97,
-          1335.7
+          1336.97
         ],
-        "pivot_shift": -39.23
+        "pivot_shift": -45.73
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -125,13 +125,13 @@
       "cpr_trend": {
         "direction": "sideways",
         "pivots": [
+          2589.03,
           2602.97,
           2543.47,
           2513.23,
-          2542.87,
-          2628.37
+          2542.87
         ],
-        "pivot_shift": 25.4
+        "pivot_shift": -46.16
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -190,15 +190,15 @@
         "width_pct": 7.123
       },
       "cpr_trend": {
-        "direction": "sideways",
+        "direction": "bearish",
         "pivots": [
+          870.42,
           868.05,
           856.75,
           863.22,
-          859.97,
-          866.38
+          859.97
         ],
-        "pivot_shift": -1.67
+        "pivot_shift": -10.45
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -259,13 +259,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          2118.53,
           2107.57,
           2064.87,
           2042.37,
-          2052.9,
-          2043.83
+          2052.9
         ],
-        "pivot_shift": -63.74
+        "pivot_shift": -65.63
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -324,15 +324,15 @@
         "width_pct": 6.252
       },
       "cpr_trend": {
-        "direction": "bullish",
+        "direction": "sideways",
         "pivots": [
+          1660.17,
           1648.97,
           1644.37,
           1648.9,
-          1653.7,
-          1655.1
+          1653.7
         ],
-        "pivot_shift": 6.13
+        "pivot_shift": -6.47
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -391,15 +391,15 @@
         "width_pct": 2.657
       },
       "cpr_trend": {
-        "direction": "bullish",
+        "direction": "sideways",
         "pivots": [
+          1177.53,
           1173.03,
           1157.1,
           1157.2,
-          1170.1,
-          1209.0
+          1170.1
         ],
-        "pivot_shift": 35.97
+        "pivot_shift": -7.43
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -458,15 +458,15 @@
         "width_pct": 5.494
       },
       "cpr_trend": {
-        "direction": "sideways",
+        "direction": "bearish",
         "pivots": [
+          1151.37,
           1139.67,
           1130.7,
           1122.07,
-          1122.9,
-          1126.6
+          1122.9
         ],
-        "pivot_shift": -13.07
+        "pivot_shift": -28.47
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -527,13 +527,13 @@
       "cpr_trend": {
         "direction": "bullish",
         "pivots": [
+          2153.27,
           2167.13,
           2148.8,
           2152.1,
-          2196.5,
-          2215.37
+          2196.5
         ],
-        "pivot_shift": 48.24
+        "pivot_shift": 43.23
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -594,13 +594,13 @@
       "cpr_trend": {
         "direction": "sideways",
         "pivots": [
+          308.52,
           308.72,
           304.52,
           300.63,
-          301.68,
-          303.42
+          301.68
         ],
-        "pivot_shift": -5.3
+        "pivot_shift": -6.84
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -659,15 +659,15 @@
         "width_pct": 2.948
       },
       "cpr_trend": {
-        "direction": "bearish",
+        "direction": "sideways",
         "pivots": [
+          511.35,
           518.43,
           517.5,
           517.12,
-          527.0,
-          522.77
+          527.0
         ],
-        "pivot_shift": 4.34
+        "pivot_shift": 15.65
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -726,15 +726,15 @@
         "width_pct": 2.174
       },
       "cpr_trend": {
-        "direction": "sideways",
+        "direction": "bearish",
         "pivots": [
+          4171.67,
           4151.53,
           4116.93,
           4128.9,
-          4119.9,
-          4130.37
+          4119.9
         ],
-        "pivot_shift": -21.16
+        "pivot_shift": -51.77
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -795,13 +795,13 @@
       "cpr_trend": {
         "direction": "bullish",
         "pivots": [
+          1397.4,
           1404.97,
           1404.83,
           1410.23,
-          1435.23,
-          1445.33
+          1435.23
         ],
-        "pivot_shift": 40.36
+        "pivot_shift": 37.83
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -860,15 +860,15 @@
         "width_pct": 3.272
       },
       "cpr_trend": {
-        "direction": "sideways",
+        "direction": "bearish",
         "pivots": [
+          1091.77,
           1089.07,
           1082.8,
           1088.77,
-          1067.63,
-          1075.6
+          1067.63
         ],
-        "pivot_shift": -13.47
+        "pivot_shift": -24.14
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -927,15 +927,15 @@
         "width_pct": 4.616
       },
       "cpr_trend": {
-        "direction": "sideways",
+        "direction": "bearish",
         "pivots": [
+          13811.0,
           13727.33,
           13562.67,
           13583.67,
-          13515.0,
-          13578.67
+          13515.0
         ],
-        "pivot_shift": -148.66
+        "pivot_shift": -296.0
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -994,15 +994,15 @@
         "width_pct": 1.423
       },
       "cpr_trend": {
-        "direction": "sideways",
+        "direction": "bullish",
         "pivots": [
+          2562.13,
           2573.43,
           2554.33,
           2577.53,
-          2588.93,
-          2558.93
+          2588.93
         ],
-        "pivot_shift": -14.5
+        "pivot_shift": 26.8
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -1063,13 +1063,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          4719.1,
           4703.67,
           4632.4,
           4600.4,
-          4593.33,
-          4635.9
+          4593.33
         ],
-        "pivot_shift": -67.77
+        "pivot_shift": -125.77
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -1130,13 +1130,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          1943.93,
           1922.13,
           1901.67,
           1897.17,
-          1885.93,
-          1904.57
+          1885.93
         ],
-        "pivot_shift": -17.56
+        "pivot_shift": -58.0
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -1195,15 +1195,15 @@
         "width_pct": 2.863
       },
       "cpr_trend": {
-        "direction": "sideways",
+        "direction": "bearish",
         "pivots": [
+          1321.9,
           1309.83,
           1289.7,
           1286.0,
-          1300.1,
-          1306.2
+          1300.1
         ],
-        "pivot_shift": -3.63
+        "pivot_shift": -21.8
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -1264,13 +1264,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          261.27,
           269.55,
           265.33,
           261.02,
-          258.3,
-          259.38
+          258.3
         ],
-        "pivot_shift": -10.17
+        "pivot_shift": -2.97
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -1329,15 +1329,15 @@
         "width_pct": 0.016
       },
       "cpr_trend": {
-        "direction": "bearish",
+        "direction": "sideways",
         "pivots": [
+          430.48,
           433.93,
           423.13,
           416.82,
-          427.13,
-          425.95
+          427.13
         ],
-        "pivot_shift": -7.98
+        "pivot_shift": -3.35
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -1398,13 +1398,13 @@
       "cpr_trend": {
         "direction": "sideways",
         "pivots": [
+          193.38,
           194.24,
           192.7,
           191.81,
-          194.16,
-          199.45
+          194.16
         ],
-        "pivot_shift": 5.21
+        "pivot_shift": 0.78
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -1465,13 +1465,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          223.42,
           224.19,
           222.52,
           222.5,
-          222.01,
-          224.49
+          222.01
         ],
-        "pivot_shift": 0.3
+        "pivot_shift": -1.41
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -1532,13 +1532,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          329.47,
           328.48,
           326.22,
           325.77,
-          323.25,
-          325.82
+          323.25
         ],
-        "pivot_shift": -2.66
+        "pivot_shift": -6.22
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -1599,13 +1599,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          275.4,
           274.77,
           268.25,
           267.15,
-          263.03,
-          263.9
+          263.03
         ],
-        "pivot_shift": -10.87
+        "pivot_shift": -12.37
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -1666,13 +1666,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          165.3,
           164.18,
           161.76,
           161.41,
-          160.86,
-          162.04
+          160.86
         ],
-        "pivot_shift": -2.14
+        "pivot_shift": -4.44
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -1731,15 +1731,15 @@
         "width_pct": 3.503
       },
       "cpr_trend": {
-        "direction": "sideways",
+        "direction": "bearish",
         "pivots": [
+          932.97,
           928.97,
           908.17,
           898.93,
-          914.3,
-          948.02
+          914.3
         ],
-        "pivot_shift": 19.05
+        "pivot_shift": -18.67
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -1798,15 +1798,15 @@
         "width_pct": 2.011
       },
       "cpr_trend": {
-        "direction": "sideways",
+        "direction": "bearish",
         "pivots": [
+          1431.2,
           1429.77,
           1402.4,
           1387.0,
-          1424.03,
-          1492.13
+          1424.03
         ],
-        "pivot_shift": 62.36
+        "pivot_shift": -7.17
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -1867,13 +1867,13 @@
       "cpr_trend": {
         "direction": "sideways",
         "pivots": [
+          1375.77,
           1385.37,
           1365.83,
           1393.0,
-          1389.87,
-          1423.63
+          1389.87
         ],
-        "pivot_shift": 38.26
+        "pivot_shift": 14.1
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -1934,13 +1934,13 @@
       "cpr_trend": {
         "direction": "bullish",
         "pivots": [
+          11935.0,
           12047.67,
           12325.33,
           12581.33,
-          12806.0,
-          12813.0
+          12806.0
         ],
-        "pivot_shift": 765.33
+        "pivot_shift": 871.0
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -2001,13 +2001,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          1328.03,
           1340.1,
           1324.37,
           1317.13,
-          1304.83,
-          1331.63
+          1304.83
         ],
-        "pivot_shift": -8.47
+        "pivot_shift": -23.2
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -2068,13 +2068,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          2667.73,
           2633.37,
           2607.47,
           2598.7,
-          2618.7,
-          2610.77
+          2618.7
         ],
-        "pivot_shift": -22.6
+        "pivot_shift": -49.03
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -2135,13 +2135,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          1874.53,
           1858.27,
           1824.3,
           1812.03,
-          1789.9,
-          1781.47
+          1789.9
         ],
-        "pivot_shift": -76.8
+        "pivot_shift": -84.63
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -2202,13 +2202,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          12756.33,
           12685.67,
           12426.0,
           12232.0,
-          11995.33,
-          11998.67
+          11995.33
         ],
-        "pivot_shift": -687.0
+        "pivot_shift": -761.0
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -2269,13 +2269,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          3198.67,
           3177.2,
           3121.7,
           3068.27,
-          3031.87,
-          3055.73
+          3031.87
         ],
-        "pivot_shift": -121.47
+        "pivot_shift": -166.8
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -2336,13 +2336,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          953.18,
           953.0,
           943.0,
           928.28,
-          913.03,
-          929.33
+          913.03
         ],
-        "pivot_shift": -23.67
+        "pivot_shift": -40.15
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -2403,13 +2403,13 @@
       "cpr_trend": {
         "direction": "bullish",
         "pivots": [
+          1452.67,
           1455.17,
           1441.8,
           1454.83,
-          1466.03,
-          1488.07
+          1466.03
         ],
-        "pivot_shift": 32.9
+        "pivot_shift": 13.36
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -2470,13 +2470,13 @@
       "cpr_trend": {
         "direction": "sideways",
         "pivots": [
+          8058.33,
           8099.17,
           8045.17,
           8131.67,
-          8107.5,
-          8123.33
+          8107.5
         ],
-        "pivot_shift": 24.16
+        "pivot_shift": 49.17
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -2537,13 +2537,13 @@
       "cpr_trend": {
         "direction": "sideways",
         "pivots": [
+          9126.0,
           9116.67,
           9092.67,
           9288.33,
-          9314.83,
-          9306.83
+          9314.83
         ],
-        "pivot_shift": 190.16
+        "pivot_shift": 188.83
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -2604,13 +2604,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          308.52,
           304.15,
           294.38,
           291.02,
-          292.83,
-          292.23
+          292.83
         ],
-        "pivot_shift": -11.92
+        "pivot_shift": -15.69
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -2671,13 +2671,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          389.3,
           393.43,
           393.07,
           391.57,
-          389.03,
-          390.2
+          389.03
         ],
-        "pivot_shift": -3.23
+        "pivot_shift": -0.27
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -2736,15 +2736,15 @@
         "width_pct": 1.285
       },
       "cpr_trend": {
-        "direction": "sideways",
+        "direction": "bearish",
         "pivots": [
+          5049.47,
           5005.63,
           4909.9,
           4845.83,
-          4876.77,
-          4923.27
+          4876.77
         ],
-        "pivot_shift": -82.36
+        "pivot_shift": -172.7
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -2803,15 +2803,15 @@
         "width_pct": 0.53
       },
       "cpr_trend": {
-        "direction": "bullish",
+        "direction": "sideways",
         "pivots": [
+          1129.57,
           1127.03,
           1118.87,
           1122.33,
-          1122.97,
-          1130.53
+          1122.97
         ],
-        "pivot_shift": 3.5
+        "pivot_shift": -6.6
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -2870,15 +2870,15 @@
         "width_pct": 3.124
       },
       "cpr_trend": {
-        "direction": "sideways",
+        "direction": "bearish",
         "pivots": [
+          5665.33,
           5508.33,
           5382.0,
           5363.33,
-          5370.33,
-          5450.67
+          5370.33
         ],
-        "pivot_shift": -57.66
+        "pivot_shift": -295.0
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -2937,15 +2937,15 @@
         "width_pct": 0.154
       },
       "cpr_trend": {
-        "direction": "sideways",
+        "direction": "bearish",
         "pivots": [
+          921.97,
           915.1,
           919.3,
           915.98,
-          907.55,
-          919.03
+          907.55
         ],
-        "pivot_shift": 3.93
+        "pivot_shift": -14.42
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -3006,13 +3006,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          1876.9,
           1893.07,
           1851.93,
           1840.73,
-          1832.63,
-          1822.07
+          1832.63
         ],
-        "pivot_shift": -71.0
+        "pivot_shift": -44.27
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -3073,13 +3073,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          598.83,
           595.77,
           586.75,
           577.62,
-          576.93,
-          582.45
+          576.93
         ],
-        "pivot_shift": -13.32
+        "pivot_shift": -21.9
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -3140,13 +3140,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          10474.0,
           10267.0,
           10250.33,
           10211.33,
-          10064.67,
-          10136.67
+          10064.67
         ],
-        "pivot_shift": -130.33
+        "pivot_shift": -409.33
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -3207,13 +3207,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          3492.07,
           3429.97,
           3402.23,
           3406.0,
-          3398.07,
-          3366.17
+          3398.07
         ],
-        "pivot_shift": -63.8
+        "pivot_shift": -94.0
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -3274,13 +3274,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          938.1,
           924.78,
           917.05,
           917.33,
-          902.82,
-          900.32
+          902.82
         ],
-        "pivot_shift": -24.46
+        "pivot_shift": -35.28
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -3339,15 +3339,15 @@
         "width_pct": 2.736
       },
       "cpr_trend": {
-        "direction": "sideways",
+        "direction": "bullish",
         "pivots": [
+          3317.4,
           3326.47,
           3400.37,
           3426.73,
-          3367.4,
-          3330.8
+          3367.4
         ],
-        "pivot_shift": 4.33
+        "pivot_shift": 50.0
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -3406,15 +3406,15 @@
         "width_pct": 2.172
       },
       "cpr_trend": {
-        "direction": "bearish",
+        "direction": "sideways",
         "pivots": [
+          414.98,
           417.93,
           416.9,
           424.7,
-          420.97,
-          420.42
+          420.97
         ],
-        "pivot_shift": 2.49
+        "pivot_shift": 5.99
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -3475,13 +3475,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          168.55,
           167.2,
           165.33,
           162.72,
-          157.95,
-          158.03
+          157.95
         ],
-        "pivot_shift": -9.17
+        "pivot_shift": -10.6
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -3540,15 +3540,15 @@
         "width_pct": 4.471
       },
       "cpr_trend": {
-        "direction": "sideways",
+        "direction": "bearish",
         "pivots": [
+          372.58,
           367.23,
           358.4,
           350.08,
-          352.12,
-          355.73
+          352.12
         ],
-        "pivot_shift": -11.5
+        "pivot_shift": -20.46
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -3609,13 +3609,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          88.32,
           88.05,
           87.51,
           86.06,
-          86.44,
-          84.5
+          86.44
         ],
-        "pivot_shift": -3.55
+        "pivot_shift": -1.88
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -3676,13 +3676,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          1008.65,
           986.8,
           969.0,
           957.57,
-          954.27,
-          971.37
+          954.27
         ],
-        "pivot_shift": -15.43
+        "pivot_shift": -54.38
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -3743,13 +3743,13 @@
       "cpr_trend": {
         "direction": "sideways",
         "pivots": [
+          148.72,
           150.49,
           149.04,
           146.86,
-          148.24,
-          150.78
+          148.24
         ],
-        "pivot_shift": 0.29
+        "pivot_shift": -0.48
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -3808,15 +3808,15 @@
         "width_pct": 3.951
       },
       "cpr_trend": {
-        "direction": "sideways",
+        "direction": "bearish",
         "pivots": [
+          280.33,
           279.12,
           277.03,
           276.05,
-          284.1,
-          290.38
+          284.1
         ],
-        "pivot_shift": 11.26
+        "pivot_shift": 3.77
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -3877,13 +3877,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          2438.67,
           2449.13,
           2427.63,
           2398.57,
-          2361.0,
-          2451.17
+          2361.0
         ],
-        "pivot_shift": 2.04
+        "pivot_shift": -77.67
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -3944,13 +3944,13 @@
       "cpr_trend": {
         "direction": "bullish",
         "pivots": [
+          2060.6,
           2073.1,
           2062.3,
           2068.1,
-          2105.2,
-          2212.33
+          2105.2
         ],
-        "pivot_shift": 139.23
+        "pivot_shift": 44.6
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -4009,15 +4009,15 @@
         "width_pct": 3.507
       },
       "cpr_trend": {
-        "direction": "sideways",
+        "direction": "bearish",
         "pivots": [
+          6361.0,
           6285.83,
           6204.83,
           6168.33,
-          6181.33,
-          6347.67
+          6181.33
         ],
-        "pivot_shift": 61.84
+        "pivot_shift": -179.67
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -4078,13 +4078,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          9508.33,
           9695.0,
           9692.0,
           9659.67,
-          9492.83,
-          9658.0
+          9492.83
         ],
-        "pivot_shift": -37.0
+        "pivot_shift": -15.5
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -4145,13 +4145,13 @@
       "cpr_trend": {
         "direction": "sideways",
         "pivots": [
+          4363.53,
           4382.63,
           4367.47,
           4378.8,
-          4346.8,
-          4455.97
+          4346.8
         ],
-        "pivot_shift": 73.34
+        "pivot_shift": -16.73
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -4212,13 +4212,13 @@
       "cpr_trend": {
         "direction": "bullish",
         "pivots": [
+          1877.83,
           1866.0,
           1897.57,
           1915.3,
-          1918.63,
-          1920.5
+          1918.63
         ],
-        "pivot_shift": 54.5
+        "pivot_shift": 40.8
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -4279,13 +4279,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          203.43,
           201.24,
           199.12,
           198.0,
-          198.22,
-          197.65
+          198.22
         ],
-        "pivot_shift": -3.59
+        "pivot_shift": -5.21
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -4346,13 +4346,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          1300.73,
           1228.3,
           1224.33,
           1222.57,
-          1207.67,
-          1204.43
+          1207.67
         ],
-        "pivot_shift": -23.87
+        "pivot_shift": -93.06
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -4411,15 +4411,15 @@
         "width_pct": 3.663
       },
       "cpr_trend": {
-        "direction": "sideways",
+        "direction": "bullish",
         "pivots": [
+          5223.1,
           5362.0,
           5443.33,
           5466.83,
-          5463.67,
-          5459.33
+          5463.67
         ],
-        "pivot_shift": 97.33
+        "pivot_shift": 240.57
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -4480,13 +4480,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          190.94,
           192.68,
           188.75,
           187.63,
-          185.83,
-          185.97
+          185.83
         ],
-        "pivot_shift": -6.71
+        "pivot_shift": -5.11
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -4547,13 +4547,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          82.52,
           82.54,
           80.75,
           80.02,
-          79.43,
-          79.71
+          79.43
         ],
-        "pivot_shift": -2.83
+        "pivot_shift": -3.09
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -4614,13 +4614,13 @@
       "cpr_trend": {
         "direction": "sideways",
         "pivots": [
+          78.24,
           79.3,
           78.4,
           79.17,
-          78.48,
-          78.66
+          78.48
         ],
-        "pivot_shift": -0.64
+        "pivot_shift": 0.24
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -4681,13 +4681,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          301.7,
           301.13,
           296.42,
           295.83,
-          294.27,
-          295.7
+          294.27
         ],
-        "pivot_shift": -5.43
+        "pivot_shift": -7.43
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -4748,13 +4748,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          335.35,
           331.98,
           324.75,
           322.98,
-          321.7,
-          323.38
+          321.7
         ],
-        "pivot_shift": -8.6
+        "pivot_shift": -13.65
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -4767,22 +4767,22 @@
       "name": "Jio Financial Services",
       "sector": "Financial Services",
       "fno": true,
-      "price": 217.4,
-      "change": 0.42,
-      "volume": 8437451,
+      "price": 216.5,
+      "change": -0.73,
+      "volume": 9926012,
       "daily": {
         "curr_cpr": {
-          "pivot": 216.65,
-          "tc": 217.02,
-          "bc": 216.28
-        },
-        "prev_cpr": {
           "pivot": 216.64,
           "tc": 216.71,
           "bc": 216.57
         },
+        "prev_cpr": {
+          "pivot": 219.1,
+          "tc": 219.59,
+          "bc": 218.6
+        },
         "inside": false,
-        "width_pct": 0.34
+        "width_pct": 0.065
       },
       "weekly": {
         "curr_cpr": {
@@ -4796,7 +4796,7 @@
           "bc": 223.29
         },
         "inside": false,
-        "width_pct": 1.311
+        "width_pct": 1.316
       },
       "monthly": {
         "curr_cpr": {
@@ -4810,23 +4810,23 @@
           "bc": 206.98
         },
         "inside": false,
-        "width_pct": 1.334
+        "width_pct": 1.339
       },
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          223.98,
           224.51,
           220.18,
           219.1,
-          216.64,
-          216.65
+          216.64
         ],
-        "pivot_shift": -7.86
+        "pivot_shift": -7.34
       },
       "virgin_cpr": {
         "is_virgin": true,
-        "position": "above",
-        "dist_pct": 0.17
+        "position": "below",
+        "dist_pct": 0.03
       }
     },
     {
@@ -4882,13 +4882,13 @@
       "cpr_trend": {
         "direction": "bullish",
         "pivots": [
+          357.73,
           359.78,
           360.27,
           363.42,
-          358.18,
-          362.57
+          358.18
         ],
-        "pivot_shift": 2.79
+        "pivot_shift": 0.45
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -4949,13 +4949,13 @@
       "cpr_trend": {
         "direction": "sideways",
         "pivots": [
+          3589.87,
           3585.67,
           3546.03,
           3548.67,
-          3567.93,
-          3531.8
+          3567.93
         ],
-        "pivot_shift": -53.87
+        "pivot_shift": -21.94
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -5016,13 +5016,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          458.68,
           459.77,
           451.18,
           444.87,
-          443.5,
-          444.8
+          443.5
         ],
-        "pivot_shift": -14.97
+        "pivot_shift": -15.18
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -5083,13 +5083,13 @@
       "cpr_trend": {
         "direction": "sideways",
         "pivots": [
+          1214.93,
           1217.07,
           1193.83,
           1185.57,
-          1199.33,
-          1223.9
+          1199.33
         ],
-        "pivot_shift": 6.83
+        "pivot_shift": -15.6
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -5148,15 +5148,15 @@
         "width_pct": 1.402
       },
       "cpr_trend": {
-        "direction": "bullish",
+        "direction": "sideways",
         "pivots": [
+          2639.0,
           2633.5,
           2600.33,
           2612.17,
-          2615.37,
-          2620.43
+          2615.37
         ],
-        "pivot_shift": -13.07
+        "pivot_shift": -23.63
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -5217,13 +5217,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          1748.07,
           1736.87,
           1695.83,
           1698.23,
-          1691.57,
-          1691.43
+          1691.57
         ],
-        "pivot_shift": -45.44
+        "pivot_shift": -56.5
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -5351,13 +5351,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          571.28,
           576.62,
           575.53,
           567.32,
-          555.6,
-          560.28
+          555.6
         ],
-        "pivot_shift": -16.34
+        "pivot_shift": -15.68
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -5418,13 +5418,13 @@
       "cpr_trend": {
         "direction": "sideways",
         "pivots": [
+          575.13,
           576.37,
           576.3,
           572.93,
-          581.23,
-          599.47
+          581.23
         ],
-        "pivot_shift": 23.1
+        "pivot_shift": 6.1
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -5485,13 +5485,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          1433.57,
           1427.57,
           1394.47,
           1379.5,
-          1393.43,
-          1391.7
+          1393.43
         ],
-        "pivot_shift": -35.87
+        "pivot_shift": -40.14
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -5552,13 +5552,13 @@
       "cpr_trend": {
         "direction": "sideways",
         "pivots": [
+          188.52,
           190.04,
           189.55,
           189.35,
-          190.89,
-          195.59
+          190.89
         ],
-        "pivot_shift": 5.55
+        "pivot_shift": 2.37
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -5619,13 +5619,13 @@
       "cpr_trend": {
         "direction": "bullish",
         "pivots": [
+          143.57,
           144.36,
           141.65,
           141.66,
-          143.54,
-          144.68
+          143.54
         ],
-        "pivot_shift": 0.32
+        "pivot_shift": -0.03
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -5684,15 +5684,15 @@
         "width_pct": 2.105
       },
       "cpr_trend": {
-        "direction": "bullish",
+        "direction": "sideways",
         "pivots": [
+          386.55,
           384.87,
           374.22,
           374.25,
-          378.78,
-          379.7
+          378.78
         ],
-        "pivot_shift": -5.17
+        "pivot_shift": -7.77
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -5751,15 +5751,15 @@
         "width_pct": 1.938
       },
       "cpr_trend": {
-        "direction": "sideways",
+        "direction": "bearish",
         "pivots": [
+          419.58,
           415.07,
           408.2,
           410.27,
-          405.72,
-          407.52
+          405.72
         ],
-        "pivot_shift": -7.55
+        "pivot_shift": -13.86
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -5818,15 +5818,15 @@
         "width_pct": 0.139
       },
       "cpr_trend": {
-        "direction": "sideways",
+        "direction": "bearish",
         "pivots": [
+          544.65,
           542.9,
           541.9,
           547.88,
-          539.3,
-          549.98
+          539.3
         ],
-        "pivot_shift": 7.08
+        "pivot_shift": -5.35
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -5887,13 +5887,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          69.06,
           68.66,
           68.42,
           67.76,
-          67.17,
-          67.57
+          67.17
         ],
-        "pivot_shift": -1.09
+        "pivot_shift": -1.89
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -5954,13 +5954,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          163.11,
           161.77,
           161.5,
           160.08,
-          158.65,
-          161.3
+          158.65
         ],
-        "pivot_shift": -0.47
+        "pivot_shift": -4.46
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -6019,15 +6019,15 @@
         "width_pct": 1.28
       },
       "cpr_trend": {
-        "direction": "sideways",
+        "direction": "bearish",
         "pivots": [
+          245.08,
           243.73,
           238.83,
           240.92,
-          238.05,
-          243.33
+          238.05
         ],
-        "pivot_shift": -0.4
+        "pivot_shift": -7.03
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -6088,13 +6088,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          1141.5,
           1147.23,
           1134.23,
           1126.0,
-          1104.1,
-          1106.8
+          1104.1
         ],
-        "pivot_shift": -40.43
+        "pivot_shift": -37.4
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -6153,15 +6153,15 @@
         "width_pct": 0.713
       },
       "cpr_trend": {
-        "direction": "sideways",
+        "direction": "bearish",
         "pivots": [
+          309.02,
           305.88,
           304.08,
           304.7,
-          298.87,
-          303.62
+          298.87
         ],
-        "pivot_shift": -2.26
+        "pivot_shift": -10.15
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -6220,15 +6220,15 @@
         "width_pct": 1.49
       },
       "cpr_trend": {
-        "direction": "bearish",
+        "direction": "sideways",
         "pivots": [
+          408.88,
           414.37,
           411.23,
           408.1,
-          409.02,
-          408.7
+          409.02
         ],
-        "pivot_shift": -5.67
+        "pivot_shift": 0.14
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -6289,13 +6289,13 @@
       "cpr_trend": {
         "direction": "sideways",
         "pivots": [
+          921.47,
           933.53,
           930.52,
           934.35,
-          931.73,
-          938.48
+          931.73
         ],
-        "pivot_shift": 4.95
+        "pivot_shift": 10.26
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -6356,13 +6356,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          1807.17,
           1806.1,
           1771.97,
           1746.67,
-          1747.9,
-          1736.83
+          1747.9
         ],
-        "pivot_shift": -69.27
+        "pivot_shift": -59.27
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -6421,15 +6421,15 @@
         "width_pct": 2.392
       },
       "cpr_trend": {
-        "direction": "bearish",
+        "direction": "sideways",
         "pivots": [
+          923.72,
           927.08,
           925.07,
           922.07,
-          936.62,
-          927.13
+          936.62
         ],
-        "pivot_shift": 0.05
+        "pivot_shift": 12.9
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -6490,13 +6490,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          322.68,
           329.25,
           328.03,
           327.68,
-          324.32,
-          326.93
+          324.32
         ],
-        "pivot_shift": -2.32
+        "pivot_shift": 1.64
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -6557,13 +6557,13 @@
       "cpr_trend": {
         "direction": "sideways",
         "pivots": [
+          676.67,
           708.35,
           679.75,
           662.53,
-          689.65,
-          699.85
+          689.65
         ],
-        "pivot_shift": -8.5
+        "pivot_shift": 12.98
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -6622,15 +6622,15 @@
         "width_pct": 0.682
       },
       "cpr_trend": {
-        "direction": "bullish",
+        "direction": "sideways",
         "pivots": [
+          1735.6,
           1733.47,
           1716.67,
           1743.97,
-          1753.2,
-          1754.07
+          1753.2
         ],
-        "pivot_shift": 20.6
+        "pivot_shift": 17.6
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -6689,15 +6689,15 @@
         "width_pct": 1.669
       },
       "cpr_trend": {
-        "direction": "sideways",
+        "direction": "bearish",
         "pivots": [
+          3888.03,
           3885.17,
           3857.13,
           3792.13,
-          3822.73,
-          4012.67
+          3822.73
         ],
-        "pivot_shift": 127.5
+        "pivot_shift": -65.3
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -6758,13 +6758,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          2086.73,
           2145.4,
           2137.6,
           2114.77,
-          2101.4,
-          2099.3
+          2101.4
         ],
-        "pivot_shift": -46.1
+        "pivot_shift": 14.67
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -6825,13 +6825,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          5096.17,
           5079.83,
           5073.17,
           5074.0,
-          5024.67,
-          4990.33
+          5024.67
         ],
-        "pivot_shift": -89.5
+        "pivot_shift": -71.5
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -6892,13 +6892,13 @@
       "cpr_trend": {
         "direction": "bullish",
         "pivots": [
+          1174.23,
           1194.8,
           1197.23,
           1198.9,
-          1188.23,
-          1197.03
+          1188.23
         ],
-        "pivot_shift": 2.23
+        "pivot_shift": 14.0
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -6959,13 +6959,13 @@
       "cpr_trend": {
         "direction": "sideways",
         "pivots": [
+          450.92,
           454.73,
           450.62,
           451.23,
-          448.12,
-          461.32
+          448.12
         ],
-        "pivot_shift": 6.59
+        "pivot_shift": -2.8
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -7026,13 +7026,13 @@
       "cpr_trend": {
         "direction": "sideways",
         "pivots": [
+          3446.53,
           3489.4,
           3470.37,
           3477.63,
-          3452.43,
-          3454.93
+          3452.43
         ],
-        "pivot_shift": -34.47
+        "pivot_shift": 5.9
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -7091,15 +7091,15 @@
         "width_pct": 3.49
       },
       "cpr_trend": {
-        "direction": "bullish",
+        "direction": "sideways",
         "pivots": [
+          832.6,
           827.77,
           812.0,
           854.42,
-          866.02,
-          869.57
+          866.02
         ],
-        "pivot_shift": 41.8
+        "pivot_shift": 33.42
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -7160,13 +7160,13 @@
       "cpr_trend": {
         "direction": "bullish",
         "pivots": [
+          363.08,
           369.07,
           367.58,
           374.97,
-          376.83,
-          379.72
+          376.83
         ],
-        "pivot_shift": 10.65
+        "pivot_shift": 13.75
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -7227,13 +7227,13 @@
       "cpr_trend": {
         "direction": "bullish",
         "pivots": [
+          1836.0,
           1836.7,
           1837.83,
           1861.13,
-          1890.37,
-          1902.37
+          1890.37
         ],
-        "pivot_shift": 65.67
+        "pivot_shift": 54.37
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -7294,13 +7294,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          809.27,
           805.13,
           795.85,
           796.7,
-          789.77,
-          786.98
+          789.77
         ],
-        "pivot_shift": -18.15
+        "pivot_shift": -19.5
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -7361,13 +7361,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          1954.0,
           1937.6,
           1899.6,
           1868.5,
-          1815.53,
-          1803.37
+          1815.53
         ],
-        "pivot_shift": -134.23
+        "pivot_shift": -138.47
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -7428,13 +7428,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          1509.6,
           1486.27,
           1476.53,
           1466.03,
-          1458.4,
-          1448.97
+          1458.4
         ],
-        "pivot_shift": -37.3
+        "pivot_shift": -51.2
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -7495,13 +7495,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          25895.0,
           25706.67,
           25085.0,
           24783.33,
-          24286.67,
-          23998.33
+          24286.67
         ],
-        "pivot_shift": -1708.34
+        "pivot_shift": -1608.33
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -7562,13 +7562,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          391.3,
           387.98,
           379.5,
           374.93,
-          369.03,
-          366.37
+          369.03
         ],
-        "pivot_shift": -21.61
+        "pivot_shift": -22.27
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -7629,13 +7629,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          1254.83,
           1245.3,
           1222.57,
           1209.97,
-          1195.17,
-          1188.17
+          1195.17
         ],
-        "pivot_shift": -57.13
+        "pivot_shift": -59.66
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -7694,15 +7694,15 @@
         "width_pct": 3.815
       },
       "cpr_trend": {
-        "direction": "sideways",
+        "direction": "bullish",
         "pivots": [
+          3691.9,
           3694.87,
           3721.6,
           3759.07,
-          3699.37,
-          3658.37
+          3699.37
         ],
-        "pivot_shift": -36.5
+        "pivot_shift": 7.47
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -7761,15 +7761,15 @@
         "width_pct": 4.407
       },
       "cpr_trend": {
-        "direction": "sideways",
+        "direction": "bullish",
         "pivots": [
+          7226.0,
           7326.0,
           7407.67,
           7461.33,
-          7406.5,
-          7404.67
+          7406.5
         ],
-        "pivot_shift": 78.67
+        "pivot_shift": 180.5
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -7828,15 +7828,15 @@
         "width_pct": 1.519
       },
       "cpr_trend": {
-        "direction": "bearish",
+        "direction": "sideways",
         "pivots": [
+          7549.33,
           7587.17,
           7533.0,
           7537.33,
-          7391.5,
-          7321.0
+          7391.5
         ],
-        "pivot_shift": -266.17
+        "pivot_shift": -157.83
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -7895,15 +7895,15 @@
         "width_pct": 3.272
       },
       "cpr_trend": {
-        "direction": "sideways",
+        "direction": "bullish",
         "pivots": [
+          430.7,
           441.98,
           445.33,
           447.23,
-          437.95,
-          435.73
+          437.95
         ],
-        "pivot_shift": -6.25
+        "pivot_shift": 7.25
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -7962,15 +7962,15 @@
         "width_pct": 0.691
       },
       "cpr_trend": {
-        "direction": "sideways",
+        "direction": "bullish",
         "pivots": [
+          4248.07,
           4270.7,
           4282.8,
           4356.57,
-          4310.4,
-          4306.4
+          4310.4
         ],
-        "pivot_shift": 35.7
+        "pivot_shift": 62.33
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -8029,15 +8029,15 @@
         "width_pct": 4.015
       },
       "cpr_trend": {
-        "direction": "sideways",
+        "direction": "bearish",
         "pivots": [
+          152.32,
           149.58,
           150.75,
           150.73,
-          148.46,
-          149.34
+          148.46
         ],
-        "pivot_shift": -0.24
+        "pivot_shift": -3.86
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -8096,15 +8096,15 @@
         "width_pct": 2.889
       },
       "cpr_trend": {
-        "direction": "bearish",
+        "direction": "sideways",
         "pivots": [
+          2597.5,
           2710.77,
           2722.47,
           2649.37,
-          2586.07,
-          2574.1
+          2586.07
         ],
-        "pivot_shift": -136.67
+        "pivot_shift": -11.43
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -8165,13 +8165,13 @@
       "cpr_trend": {
         "direction": "sideways",
         "pivots": [
+          1819.63,
           1822.67,
           1795.03,
           1828.33,
-          1814.0,
-          1829.0
+          1814.0
         ],
-        "pivot_shift": 6.33
+        "pivot_shift": -5.63
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -8230,15 +8230,15 @@
         "width_pct": 4.895
       },
       "cpr_trend": {
-        "direction": "bearish",
+        "direction": "sideways",
         "pivots": [
+          2403.77,
           2417.77,
           2349.8,
           2312.27,
-          2343.33,
-          2328.23
+          2343.33
         ],
-        "pivot_shift": -89.54
+        "pivot_shift": -60.44
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -8299,11 +8299,11 @@
       "cpr_trend": {
         "direction": "sideways",
         "pivots": [
+          427.02,
           427.7,
           417.2,
           412.48,
-          413.45,
-          414.13
+          413.45
         ],
         "pivot_shift": -13.57
       },
@@ -8366,13 +8366,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          131580.0,
           133051.67,
           131266.67,
           129961.67,
-          129180.0,
-          129113.33
+          129180.0
         ],
-        "pivot_shift": -3938.34
+        "pivot_shift": -2400.0
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -8433,13 +8433,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          4567.1,
           4414.1,
           4406.17,
           4402.07,
-          4382.57,
-          4358.97
+          4382.57
         ],
-        "pivot_shift": -55.13
+        "pivot_shift": -184.53
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -8500,13 +8500,13 @@
       "cpr_trend": {
         "direction": "bullish",
         "pivots": [
+          52116.67,
           53430.0,
           53750.0,
           53618.33,
-          53845.0,
-          55630.0
+          53845.0
         ],
-        "pivot_shift": 2200.0
+        "pivot_shift": 1728.33
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -8565,15 +8565,15 @@
         "width_pct": 2.443
       },
       "cpr_trend": {
-        "direction": "sideways",
+        "direction": "bearish",
         "pivots": [
+          2572.1,
           2521.33,
           2497.27,
           2536.37,
-          2497.53,
-          2549.23
+          2497.53
         ],
-        "pivot_shift": 27.9
+        "pivot_shift": -74.57
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -8632,15 +8632,15 @@
         "width_pct": 7.897
       },
       "cpr_trend": {
-        "direction": "bullish",
+        "direction": "sideways",
         "pivots": [
+          270.42,
           265.82,
           261.38,
           265.72,
-          266.63,
-          271.23
+          266.63
         ],
-        "pivot_shift": 5.41
+        "pivot_shift": -3.79
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -8701,13 +8701,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          1804.73,
           1804.53,
           1775.1,
           1771.57,
-          1741.73,
-          1723.87
+          1741.73
         ],
-        "pivot_shift": -80.66
+        "pivot_shift": -63.0
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -8768,13 +8768,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          286.27,
           289.53,
           284.85,
           279.75,
-          275.43,
-          275.53
+          275.43
         ],
-        "pivot_shift": -14.0
+        "pivot_shift": -10.84
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -8833,15 +8833,15 @@
         "width_pct": 2.649
       },
       "cpr_trend": {
-        "direction": "sideways",
+        "direction": "bearish",
         "pivots": [
+          133.11,
           132.91,
           130.73,
           129.05,
-          129.75,
-          132.89
+          129.75
         ],
-        "pivot_shift": -0.02
+        "pivot_shift": -3.36
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -8902,13 +8902,13 @@
       "cpr_trend": {
         "direction": "sideways",
         "pivots": [
+          164.88,
           165.35,
           164.23,
           161.9,
-          166.3,
-          172.81
+          166.3
         ],
-        "pivot_shift": 7.46
+        "pivot_shift": 1.42
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -8969,13 +8969,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          214.28,
           215.58,
           212.6,
           209.21,
-          208.58,
-          211.35
+          208.58
         ],
-        "pivot_shift": -4.23
+        "pivot_shift": -5.7
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -9034,15 +9034,15 @@
         "width_pct": 0.631
       },
       "cpr_trend": {
-        "direction": "bearish",
+        "direction": "sideways",
         "pivots": [
+          110.02,
           110.37,
           110.16,
           109.24,
-          111.51,
-          109.5
+          111.51
         ],
-        "pivot_shift": -0.87
+        "pivot_shift": 1.49
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -9103,13 +9103,13 @@
       "cpr_trend": {
         "direction": "sideways",
         "pivots": [
+          4039.8,
           4018.93,
           3962.7,
           4030.63,
-          4091.8,
-          4073.33
+          4091.8
         ],
-        "pivot_shift": 54.4
+        "pivot_shift": 52.0
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -9168,15 +9168,15 @@
         "width_pct": 4.524
       },
       "cpr_trend": {
-        "direction": "sideways",
+        "direction": "bullish",
         "pivots": [
+          4026.43,
           4086.63,
           4006.53,
           4049.3,
-          4094.77,
-          4086.3
+          4094.77
         ],
-        "pivot_shift": -0.33
+        "pivot_shift": 68.34
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -9237,13 +9237,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          1485.2,
           1470.87,
           1439.2,
           1428.1,
-          1421.67,
-          1420.5
+          1421.67
         ],
-        "pivot_shift": -50.37
+        "pivot_shift": -63.53
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -9304,13 +9304,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          387.48,
           387.1,
           381.77,
           389.5,
-          389.22,
-          385.35
+          389.22
         ],
-        "pivot_shift": -1.75
+        "pivot_shift": 1.74
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -9369,15 +9369,15 @@
         "width_pct": 2.956
       },
       "cpr_trend": {
-        "direction": "bullish",
+        "direction": "sideways",
         "pivots": [
+          393.57,
           392.35,
           393.03,
           391.2,
-          401.4,
-          416.77
+          401.4
         ],
-        "pivot_shift": 24.42
+        "pivot_shift": 7.83
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -9436,15 +9436,15 @@
         "width_pct": 3.629
       },
       "cpr_trend": {
-        "direction": "bullish",
+        "direction": "sideways",
         "pivots": [
+          2604.3,
           2588.2,
           2592.63,
           2616.37,
-          2609.5,
-          2620.83
+          2609.5
         ],
-        "pivot_shift": 32.63
+        "pivot_shift": 5.2
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -9505,13 +9505,13 @@
       "cpr_trend": {
         "direction": "bullish",
         "pivots": [
+          1536.67,
           1537.87,
           1549.67,
           1586.9,
-          1595.43,
-          1606.9
+          1595.43
         ],
-        "pivot_shift": 69.03
+        "pivot_shift": 58.76
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -9570,15 +9570,15 @@
         "width_pct": 10.791
       },
       "cpr_trend": {
-        "direction": "bearish",
+        "direction": "sideways",
         "pivots": [
+          1626.87,
           1664.67,
           1639.53,
           1641.03,
-          1627.63,
-          1626.37
+          1627.63
         ],
-        "pivot_shift": -38.3
+        "pivot_shift": 0.76
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -9639,13 +9639,13 @@
       "cpr_trend": {
         "direction": "bullish",
         "pivots": [
+          4903.9,
           4831.6,
           4854.43,
           4951.13,
-          5109.07,
-          5365.77
+          5109.07
         ],
-        "pivot_shift": 534.17
+        "pivot_shift": 205.17
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -9704,15 +9704,15 @@
         "width_pct": 3.427
       },
       "cpr_trend": {
-        "direction": "sideways",
+        "direction": "bullish",
         "pivots": [
+          438.6,
           443.4,
           443.75,
           456.93,
-          452.3,
-          447.6
+          452.3
         ],
-        "pivot_shift": 4.2
+        "pivot_shift": 13.7
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -9771,15 +9771,15 @@
         "width_pct": 3.359
       },
       "cpr_trend": {
-        "direction": "bearish",
+        "direction": "sideways",
         "pivots": [
+          565.98,
           567.45,
           560.5,
           559.52,
-          559.82,
-          558.68
+          559.82
         ],
-        "pivot_shift": -8.77
+        "pivot_shift": -6.16
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -9840,13 +9840,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          13146.0,
           13298.33,
           13226.33,
           13149.67,
-          12834.67,
-          13222.33
+          12834.67
         ],
-        "pivot_shift": -76.0
+        "pivot_shift": -311.33
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -9905,15 +9905,15 @@
         "width_pct": 1.353
       },
       "cpr_trend": {
-        "direction": "bearish",
+        "direction": "sideways",
         "pivots": [
+          1175.5,
           1185.8,
           1183.63,
           1219.83,
-          1204.33,
-          1197.3
+          1204.33
         ],
-        "pivot_shift": 11.5
+        "pivot_shift": 28.83
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -9974,13 +9974,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          210.45,
           213.34,
           211.77,
           197.68,
-          191.92,
-          194.96
+          191.92
         ],
-        "pivot_shift": -18.38
+        "pivot_shift": -18.53
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -10041,13 +10041,13 @@
       "cpr_trend": {
         "direction": "bullish",
         "pivots": [
+          30871.67,
           31595.0,
           31678.33,
           31771.67,
-          31330.0,
-          31568.33
+          31330.0
         ],
-        "pivot_shift": -26.67
+        "pivot_shift": 458.33
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -10108,13 +10108,13 @@
       "cpr_trend": {
         "direction": "sideways",
         "pivots": [
+          1215.97,
           1215.77,
           1232.97,
           1243.97,
-          1219.23,
-          1201.5
+          1219.23
         ],
-        "pivot_shift": -14.27
+        "pivot_shift": 3.26
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -10173,15 +10173,15 @@
         "width_pct": 0.87
       },
       "cpr_trend": {
-        "direction": "bearish",
+        "direction": "sideways",
         "pivots": [
+          1541.3,
           1554.1,
           1554.17,
           1549.83,
-          1548.57,
-          1530.77
+          1548.57
         ],
-        "pivot_shift": -23.33
+        "pivot_shift": 7.27
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -10242,13 +10242,13 @@
       "cpr_trend": {
         "direction": "sideways",
         "pivots": [
+          423.08,
           425.92,
           417.4,
           410.08,
-          410.5,
-          411.58
+          410.5
         ],
-        "pivot_shift": -14.34
+        "pivot_shift": -12.58
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -10309,13 +10309,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          380.27,
           384.03,
           379.87,
           377.45,
-          375.23,
-          379.75
+          375.23
         ],
-        "pivot_shift": -4.28
+        "pivot_shift": -5.04
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -10374,15 +10374,15 @@
         "width_pct": 0.792
       },
       "cpr_trend": {
-        "direction": "bearish",
+        "direction": "sideways",
         "pivots": [
+          1080.03,
           1084.93,
           1083.9,
           1090.47,
-          1079.83,
-          1069.4
+          1079.83
         ],
-        "pivot_shift": -15.53
+        "pivot_shift": -0.2
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -10441,15 +10441,15 @@
         "width_pct": 4.978
       },
       "cpr_trend": {
-        "direction": "sideways",
+        "direction": "bullish",
         "pivots": [
+          331.85,
           332.23,
           331.37,
           332.25,
-          340.68,
-          338.42
+          340.68
         ],
-        "pivot_shift": 6.19
+        "pivot_shift": 8.83
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -10510,13 +10510,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          428.02,
           431.33,
           423.2,
           418.58,
-          414.48,
-          408.7
+          414.48
         ],
-        "pivot_shift": -22.63
+        "pivot_shift": -13.54
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -10577,13 +10577,13 @@
       "cpr_trend": {
         "direction": "sideways",
         "pivots": [
+          890.17,
           912.18,
           915.88,
           905.32,
-          900.6,
-          902.37
+          900.6
         ],
-        "pivot_shift": -9.81
+        "pivot_shift": 10.43
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -10644,13 +10644,13 @@
       "cpr_trend": {
         "direction": "bullish",
         "pivots": [
+          1195.43,
           1226.63,
           1233.57,
           1309.87,
-          1326.17,
-          1369.2
+          1326.17
         ],
-        "pivot_shift": 142.57
+        "pivot_shift": 130.74
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -10711,13 +10711,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          573.42,
           568.17,
           563.08,
           549.1,
-          534.42,
-          574.75
+          534.42
         ],
-        "pivot_shift": 6.58
+        "pivot_shift": -39.0
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -10778,13 +10778,13 @@
       "cpr_trend": {
         "direction": "bullish",
         "pivots": [
+          2538.5,
           2516.73,
           2550.0,
           2550.63,
-          2569.03,
-          2700.0
+          2569.03
         ],
-        "pivot_shift": 183.27
+        "pivot_shift": 30.53
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -10843,15 +10843,15 @@
         "width_pct": 1.389
       },
       "cpr_trend": {
-        "direction": "sideways",
+        "direction": "bearish",
         "pivots": [
+          2011.67,
           2010.03,
           2015.0,
           2010.13,
-          1998.07,
-          2012.27
+          1998.07
         ],
-        "pivot_shift": 2.24
+        "pivot_shift": -13.6
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -10910,15 +10910,15 @@
         "width_pct": 2.236
       },
       "cpr_trend": {
-        "direction": "sideways",
+        "direction": "bullish",
         "pivots": [
+          809.35,
           816.87,
           818.02,
           826.95,
-          815.83,
-          807.73
+          815.83
         ],
-        "pivot_shift": -9.14
+        "pivot_shift": 6.48
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -10979,13 +10979,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          1273.97,
           1262.37,
           1254.4,
           1263.9,
-          1236.2,
-          1223.63
+          1236.2
         ],
-        "pivot_shift": -38.74
+        "pivot_shift": -37.77
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -11044,15 +11044,15 @@
         "width_pct": 4.112
       },
       "cpr_trend": {
-        "direction": "bullish",
+        "direction": "sideways",
         "pivots": [
+          1984.33,
           1966.33,
           1927.97,
           1937.33,
-          1953.2,
-          1980.07
+          1953.2
         ],
-        "pivot_shift": 13.74
+        "pivot_shift": -31.13
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -11113,13 +11113,13 @@
       "cpr_trend": {
         "direction": "sideways",
         "pivots": [
+          784.77,
           788.68,
           785.07,
           785.22,
-          777.2,
-          780.42
+          777.2
         ],
-        "pivot_shift": -8.26
+        "pivot_shift": -7.57
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -11180,13 +11180,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          740.13,
           734.13,
           724.15,
           723.38,
-          728.78,
-          728.73
+          728.78
         ],
-        "pivot_shift": -5.4
+        "pivot_shift": -11.35
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -11247,13 +11247,13 @@
       "cpr_trend": {
         "direction": "bullish",
         "pivots": [
+          2715.87,
           2736.73,
           2724.33,
           2729.43,
-          2752.23,
-          2757.23
+          2752.23
         ],
-        "pivot_shift": 20.5
+        "pivot_shift": 36.36
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -11314,13 +11314,13 @@
       "cpr_trend": {
         "direction": "bullish",
         "pivots": [
+          1163.0,
           1178.33,
           1187.9,
           1187.83,
-          1198.07,
-          1205.37
+          1198.07
         ],
-        "pivot_shift": 27.04
+        "pivot_shift": 35.07
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -11379,15 +11379,15 @@
         "width_pct": 3.342
       },
       "cpr_trend": {
-        "direction": "bearish",
+        "direction": "sideways",
         "pivots": [
+          1925.67,
           1940.37,
           1916.23,
           1943.77,
-          1941.33,
-          1933.67
+          1941.33
         ],
-        "pivot_shift": -6.7
+        "pivot_shift": 15.66
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -11448,13 +11448,13 @@
       "cpr_trend": {
         "direction": "bullish",
         "pivots": [
+          14165.67,
           14371.0,
           14930.0,
           15476.67,
-          15529.0,
-          15502.0
+          15529.0
         ],
-        "pivot_shift": 1131.0
+        "pivot_shift": 1363.33
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -11513,15 +11513,15 @@
         "width_pct": 8.582
       },
       "cpr_trend": {
-        "direction": "bearish",
+        "direction": "sideways",
         "pivots": [
+          2737.97,
           2737.97,
           2705.73,
           2877.33,
-          2811.67,
-          2733.73
+          2811.67
         ],
-        "pivot_shift": -4.24
+        "pivot_shift": 73.7
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -11582,13 +11582,13 @@
       "cpr_trend": {
         "direction": "bullish",
         "pivots": [
+          709.08,
           709.82,
           700.37,
           706.27,
-          708.72,
-          712.35
+          708.72
         ],
-        "pivot_shift": 2.53
+        "pivot_shift": -0.36
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -11647,15 +11647,15 @@
         "width_pct": 0.754
       },
       "cpr_trend": {
-        "direction": "bearish",
+        "direction": "sideways",
         "pivots": [
+          1830.07,
           1852.03,
           1857.8,
           1853.33,
-          1825.5,
-          1803.0
+          1825.5
         ],
-        "pivot_shift": -49.03
+        "pivot_shift": -4.57
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -11714,15 +11714,15 @@
         "width_pct": 3.531
       },
       "cpr_trend": {
-        "direction": "bearish",
+        "direction": "sideways",
         "pivots": [
+          180.79,
           187.84,
           192.78,
           185.78,
-          177.95,
-          177.76
+          177.95
         ],
-        "pivot_shift": -10.08
+        "pivot_shift": -2.84
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -11783,13 +11783,13 @@
       "cpr_trend": {
         "direction": "sideways",
         "pivots": [
+          356.7,
           353.47,
           347.85,
           350.57,
-          352.12,
-          346.83
+          352.12
         ],
-        "pivot_shift": -6.64
+        "pivot_shift": -4.58
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -11850,13 +11850,13 @@
       "cpr_trend": {
         "direction": "sideways",
         "pivots": [
+          463.98,
           462.48,
           458.08,
           458.33,
-          461.33,
-          459.43
+          461.33
         ],
-        "pivot_shift": -3.05
+        "pivot_shift": -2.65
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -11917,13 +11917,13 @@
       "cpr_trend": {
         "direction": "bullish",
         "pivots": [
+          1944.1,
           1957.73,
           1962.7,
           2002.17,
-          1981.2,
-          2017.03
+          1981.2
         ],
-        "pivot_shift": 59.3
+        "pivot_shift": 37.1
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -11984,13 +11984,13 @@
       "cpr_trend": {
         "direction": "sideways",
         "pivots": [
+          296.33,
           301.35,
           299.37,
           296.77,
-          297.3,
-          300.18
+          297.3
         ],
-        "pivot_shift": -1.17
+        "pivot_shift": 0.97
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -12051,13 +12051,13 @@
       "cpr_trend": {
         "direction": "bullish",
         "pivots": [
+          2.64,
           2.68,
           2.72,
           2.73,
-          2.7,
-          2.72
+          2.7
         ],
-        "pivot_shift": 0.04
+        "pivot_shift": 0.06
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -12118,13 +12118,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          1993.8,
           1990.7,
           1973.0,
           1961.73,
-          1938.13,
-          1936.0
+          1938.13
         ],
-        "pivot_shift": -54.7
+        "pivot_shift": -55.67
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -12185,13 +12185,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          422.03,
           421.65,
           415.57,
           413.48,
-          414.75,
-          413.88
+          414.75
         ],
-        "pivot_shift": -7.77
+        "pivot_shift": -7.28
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -12252,13 +12252,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          1575.33,
           1563.7,
           1540.13,
           1534.07,
-          1529.83,
-          1506.73
+          1529.83
         ],
-        "pivot_shift": -56.97
+        "pivot_shift": -45.5
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -12317,15 +12317,15 @@
         "width_pct": 9.549
       },
       "cpr_trend": {
-        "direction": "bearish",
+        "direction": "sideways",
         "pivots": [
+          1582.37,
           1582.43,
           1625.83,
           1595.0,
-          1583.57,
-          1568.8
+          1583.57
         ],
-        "pivot_shift": -13.63
+        "pivot_shift": 1.2
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -12386,13 +12386,13 @@
       "cpr_trend": {
         "direction": "sideways",
         "pivots": [
+          6803.17,
           6816.5,
           6758.67,
           6807.17,
-          6741.83,
-          6804.67
+          6741.83
         ],
-        "pivot_shift": -11.83
+        "pivot_shift": -61.34
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -12451,15 +12451,15 @@
         "width_pct": 7.278
       },
       "cpr_trend": {
-        "direction": "sideways",
+        "direction": "bearish",
         "pivots": [
+          1244.02,
           1231.67,
           1218.7,
           1209.57,
-          1215.5,
-          1224.0
+          1215.5
         ],
-        "pivot_shift": -7.67
+        "pivot_shift": -28.52
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -12520,13 +12520,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          54.68,
           55.17,
           54.65,
           54.42,
-          54.06,
-          54.2
+          54.06
         ],
-        "pivot_shift": -0.97
+        "pivot_shift": -0.62
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -12587,13 +12587,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          157.39,
           156.46,
           152.51,
           151.63,
-          150.75,
-          151.08
+          150.75
         ],
-        "pivot_shift": -5.38
+        "pivot_shift": -6.64
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -12652,15 +12652,15 @@
         "width_pct": 2.95
       },
       "cpr_trend": {
-        "direction": "sideways",
+        "direction": "bullish",
         "pivots": [
+          2191.07,
           2222.73,
           2197.2,
           2220.43,
-          2224.73,
-          2215.73
+          2224.73
         ],
-        "pivot_shift": -7.0
+        "pivot_shift": 33.66
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -12719,15 +12719,15 @@
         "width_pct": 3.872
       },
       "cpr_trend": {
-        "direction": "bearish",
+        "direction": "sideways",
         "pivots": [
+          1111.05,
           1135.27,
           1128.8,
           1134.23,
-          1131.4,
-          1129.37
+          1131.4
         ],
-        "pivot_shift": -5.9
+        "pivot_shift": 20.35
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -12788,13 +12788,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          822.6,
           822.58,
           764.33,
           806.23,
-          800.58,
-          792.27
+          800.58
         ],
-        "pivot_shift": -30.31
+        "pivot_shift": -22.02
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -12855,13 +12855,13 @@
       "cpr_trend": {
         "direction": "sideways",
         "pivots": [
+          645.55,
           650.28,
           652.6,
           648.62,
-          645.35,
-          655.1
+          645.35
         ],
-        "pivot_shift": 4.82
+        "pivot_shift": -0.2
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -12922,13 +12922,13 @@
       "cpr_trend": {
         "direction": "sideways",
         "pivots": [
+          1168.13,
           1179.77,
           1179.93,
           1175.33,
-          1168.27,
-          1168.8
+          1168.27
         ],
-        "pivot_shift": -10.97
+        "pivot_shift": 0.14
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -12987,15 +12987,15 @@
         "width_pct": 3.367
       },
       "cpr_trend": {
-        "direction": "sideways",
+        "direction": "bullish",
         "pivots": [
+          483.8,
           498.78,
           499.27,
           500.6,
-          490.98,
-          489.07
+          490.98
         ],
-        "pivot_shift": -9.71
+        "pivot_shift": 7.18
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -13056,13 +13056,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          126.93,
           127.24,
           126.07,
           125.69,
-          123.85,
-          125.42
+          123.85
         ],
-        "pivot_shift": -1.82
+        "pivot_shift": -3.08
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -13123,13 +13123,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          1126.07,
           1124.7,
           1120.07,
           1130.6,
-          1120.4,
-          1111.77
+          1120.4
         ],
-        "pivot_shift": -12.93
+        "pivot_shift": -5.67
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -13188,15 +13188,15 @@
         "width_pct": 1.978
       },
       "cpr_trend": {
-        "direction": "sideways",
+        "direction": "bullish",
         "pivots": [
+          469.75,
           472.7,
           474.92,
           477.98,
-          476.93,
-          468.02
+          476.93
         ],
-        "pivot_shift": -4.68
+        "pivot_shift": 7.18
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -13257,13 +13257,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          5240.5,
           5208.17,
           5141.33,
           5153.33,
-          5150.0,
-          5104.83
+          5150.0
         ],
-        "pivot_shift": -103.34
+        "pivot_shift": -90.5
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -13324,13 +13324,13 @@
       "cpr_trend": {
         "direction": "sideways",
         "pivots": [
+          1767.2,
           1747.9,
           1793.53,
           1831.3,
-          1820.6,
-          1797.77
+          1820.6
         ],
-        "pivot_shift": 49.87
+        "pivot_shift": 53.4
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -13391,13 +13391,13 @@
       "cpr_trend": {
         "direction": "bullish",
         "pivots": [
+          803.27,
           810.27,
           809.62,
           809.68,
-          811.55,
-          814.8
+          811.55
         ],
-        "pivot_shift": 4.53
+        "pivot_shift": 8.28
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -13458,13 +13458,13 @@
       "cpr_trend": {
         "direction": "bullish",
         "pivots": [
+          588.88,
           603.55,
           614.37,
           622.67,
-          620.5,
-          630.4
+          620.5
         ],
-        "pivot_shift": 26.85
+        "pivot_shift": 31.62
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -13525,13 +13525,13 @@
       "cpr_trend": {
         "direction": "sideways",
         "pivots": [
+          1064.18,
           1043.77,
           1040.0,
           1089.0,
-          1093.73,
-          1080.77
+          1093.73
         ],
-        "pivot_shift": 37.0
+        "pivot_shift": 29.55
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -13592,13 +13592,13 @@
       "cpr_trend": {
         "direction": "sideways",
         "pivots": [
+          761.87,
           745.62,
           736.52,
           762.18,
-          769.22,
-          765.37
+          769.22
         ],
-        "pivot_shift": 19.75
+        "pivot_shift": 7.35
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -13659,13 +13659,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          36.49,
           36.58,
           35.91,
           35.54,
-          35.12,
-          34.92
+          35.12
         ],
-        "pivot_shift": -1.66
+        "pivot_shift": -1.37
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -13726,13 +13726,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          17.82,
           17.8,
           17.63,
           17.46,
-          17.41,
-          17.55
+          17.41
         ],
-        "pivot_shift": -0.25
+        "pivot_shift": -0.41
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -13793,13 +13793,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          1955.93,
           1969.27,
           1964.23,
           1925.43,
-          1908.17,
-          1904.7
+          1908.17
         ],
-        "pivot_shift": -64.57
+        "pivot_shift": -47.76
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -13860,13 +13860,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          1864.2,
           1832.8,
           1793.13,
           1782.17,
-          1782.33,
-          1766.77
+          1782.33
         ],
-        "pivot_shift": -66.03
+        "pivot_shift": -81.87
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -13927,13 +13927,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          626.85,
           623.08,
           618.72,
           616.48,
-          603.05,
-          603.1
+          603.05
         ],
-        "pivot_shift": -19.98
+        "pivot_shift": -23.8
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -13992,15 +13992,15 @@
         "width_pct": 3.217
       },
       "cpr_trend": {
-        "direction": "bearish",
+        "direction": "sideways",
         "pivots": [
+          283.55,
           285.37,
           281.62,
           306.8,
-          301.45,
-          300.82
+          301.45
         ],
-        "pivot_shift": 15.45
+        "pivot_shift": 17.9
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -14061,13 +14061,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          524.65,
           527.13,
           518.75,
           514.92,
-          512.9,
-          537.1
+          512.9
         ],
-        "pivot_shift": 9.97
+        "pivot_shift": -11.75
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -14128,13 +14128,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          819.7,
           807.6,
           805.03,
           803.8,
-          793.4,
-          794.82
+          793.4
         ],
-        "pivot_shift": -12.78
+        "pivot_shift": -26.3
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -14195,13 +14195,13 @@
       "cpr_trend": {
         "direction": "bullish",
         "pivots": [
+          528.43,
           526.32,
           535.2,
           545.65,
-          553.58,
-          546.78
+          553.58
         ],
-        "pivot_shift": 20.46
+        "pivot_shift": 25.15
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -14262,13 +14262,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          529.52,
           523.57,
           513.6,
           508.83,
-          509.33,
-          504.55
+          509.33
         ],
-        "pivot_shift": -19.02
+        "pivot_shift": -20.19
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -14329,13 +14329,13 @@
       "cpr_trend": {
         "direction": "sideways",
         "pivots": [
+          128.09,
           129.23,
           127.89,
           124.05,
-          124.63,
-          125.86
+          124.63
         ],
-        "pivot_shift": -3.37
+        "pivot_shift": -3.46
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -14396,13 +14396,13 @@
       "cpr_trend": {
         "direction": "sideways",
         "pivots": [
+          662.1,
           691.22,
           705.1,
           698.7,
-          680.17,
-          692.37
+          680.17
         ],
-        "pivot_shift": 1.15
+        "pivot_shift": 18.07
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -14463,13 +14463,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          654.32,
           647.17,
           633.08,
           624.1,
-          616.22,
-          619.27
+          616.22
         ],
-        "pivot_shift": -27.9
+        "pivot_shift": -38.1
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -14528,15 +14528,15 @@
         "width_pct": 1.647
       },
       "cpr_trend": {
-        "direction": "sideways",
+        "direction": "bearish",
         "pivots": [
+          675.87,
           672.28,
           669.97,
           674.95,
-          670.1,
-          673.4
+          670.1
         ],
-        "pivot_shift": 1.12
+        "pivot_shift": -5.77
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -14595,15 +14595,15 @@
         "width_pct": 7.978
       },
       "cpr_trend": {
-        "direction": "bearish",
+        "direction": "sideways",
         "pivots": [
+          1480.77,
           1512.4,
           1522.73,
           1518.0,
-          1517.8,
-          1516.37
+          1517.8
         ],
-        "pivot_shift": 3.97
+        "pivot_shift": 37.03
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -14664,13 +14664,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          369.43,
           364.3,
           358.07,
           355.78,
-          353.48,
-          353.4
+          353.48
         ],
-        "pivot_shift": -10.9
+        "pivot_shift": -15.95
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -14729,15 +14729,15 @@
         "width_pct": 4.951
       },
       "cpr_trend": {
-        "direction": "bearish",
+        "direction": "sideways",
         "pivots": [
+          450.27,
           450.48,
           445.17,
           442.43,
-          443.42,
-          442.78
+          443.42
         ],
-        "pivot_shift": -7.7
+        "pivot_shift": -6.85
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -14798,13 +14798,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          583.83,
           572.18,
           558.07,
           557.45,
-          547.53,
-          546.6
+          547.53
         ],
-        "pivot_shift": -25.58
+        "pivot_shift": -36.3
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -14865,13 +14865,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          992.9,
           985.63,
           977.38,
           967.07,
-          943.75,
-          935.8
+          943.75
         ],
-        "pivot_shift": -49.83
+        "pivot_shift": -49.15
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -14930,15 +14930,15 @@
         "width_pct": 5.117
       },
       "cpr_trend": {
-        "direction": "sideways",
+        "direction": "bearish",
         "pivots": [
+          397.93,
           389.08,
           378.23,
           379.07,
-          370.52,
-          370.55
+          370.52
         ],
-        "pivot_shift": -18.53
+        "pivot_shift": -27.41
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -14999,13 +14999,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          4274.97,
           4253.67,
           4193.2,
           4137.93,
-          4141.93,
-          4125.13
+          4141.93
         ],
-        "pivot_shift": -128.54
+        "pivot_shift": -133.04
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -15066,13 +15066,13 @@
       "cpr_trend": {
         "direction": "sideways",
         "pivots": [
+          599.9,
           609.22,
           604.43,
           594.35,
-          604.72,
-          607.22
+          604.72
         ],
-        "pivot_shift": -2.0
+        "pivot_shift": 4.82
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -15131,15 +15131,15 @@
         "width_pct": 1.364
       },
       "cpr_trend": {
-        "direction": "bearish",
+        "direction": "sideways",
         "pivots": [
+          1172.23,
           1177.27,
           1162.03,
           1137.77,
-          1159.3,
-          1149.9
+          1159.3
         ],
-        "pivot_shift": -27.37
+        "pivot_shift": -12.93
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -15200,13 +15200,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          342.25,
           343.02,
           339.1,
           338.23,
-          335.57,
-          332.22
+          335.57
         ],
-        "pivot_shift": -10.8
+        "pivot_shift": -6.68
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -15265,15 +15265,15 @@
         "width_pct": 2.702
       },
       "cpr_trend": {
-        "direction": "bullish",
+        "direction": "sideways",
         "pivots": [
+          280.73,
           277.02,
           273.93,
           283.27,
-          290.12,
-          296.03
+          290.12
         ],
-        "pivot_shift": 19.01
+        "pivot_shift": 9.39
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -15332,15 +15332,15 @@
         "width_pct": 2.375
       },
       "cpr_trend": {
-        "direction": "bearish",
+        "direction": "sideways",
         "pivots": [
+          1137.33,
           1148.33,
           1136.43,
           1142.03,
-          1132.5,
-          1131.23
+          1132.5
         ],
-        "pivot_shift": -17.1
+        "pivot_shift": -4.83
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -15399,15 +15399,15 @@
         "width_pct": 5.015
       },
       "cpr_trend": {
-        "direction": "sideways",
+        "direction": "bullish",
         "pivots": [
+          1785.33,
           1823.4,
           1888.73,
           1927.2,
-          1893.43,
-          1889.8
+          1893.43
         ],
-        "pivot_shift": 66.4
+        "pivot_shift": 108.1
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -15466,15 +15466,15 @@
         "width_pct": 0.491
       },
       "cpr_trend": {
-        "direction": "sideways",
+        "direction": "bearish",
         "pivots": [
+          547.83,
           545.37,
           543.12,
           539.48,
-          540.37,
-          560.25
+          540.37
         ],
-        "pivot_shift": 14.88
+        "pivot_shift": -7.46
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -15535,13 +15535,13 @@
       "cpr_trend": {
         "direction": "sideways",
         "pivots": [
+          10451.5,
           10523.0,
           10775.67,
           10772.33,
-          10742.67,
-          10935.67
+          10742.67
         ],
-        "pivot_shift": 412.67
+        "pivot_shift": 291.17
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -15602,13 +15602,13 @@
       "cpr_trend": {
         "direction": "sideways",
         "pivots": [
+          887.38,
           889.3,
           902.48,
           897.23,
-          885.5,
-          887.63
+          885.5
         ],
-        "pivot_shift": -1.67
+        "pivot_shift": -1.88
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -15669,13 +15669,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          1069.75,
           1087.6,
           1077.97,
           1057.5,
-          1042.17,
-          1037.6
+          1042.17
         ],
-        "pivot_shift": -50.0
+        "pivot_shift": -27.58
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -15736,13 +15736,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          28126.67,
           28095.0,
           27773.33,
           27831.67,
-          27775.0,
-          27733.33
+          27775.0
         ],
-        "pivot_shift": -361.67
+        "pivot_shift": -351.67
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -15803,13 +15803,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          3360.6,
           3280.17,
           3286.43,
           3264.87,
-          3224.27,
-          3176.0
+          3224.27
         ],
-        "pivot_shift": -104.17
+        "pivot_shift": -136.33
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -15868,15 +15868,15 @@
         "width_pct": 2.611
       },
       "cpr_trend": {
-        "direction": "bearish",
+        "direction": "sideways",
         "pivots": [
+          27561.67,
           27693.33,
           27481.67,
           28163.33,
-          27940.0,
-          27701.67
+          27940.0
         ],
-        "pivot_shift": 8.34
+        "pivot_shift": 378.33
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -15937,13 +15937,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          39.06,
           39.91,
           39.42,
           38.74,
-          38.18,
-          38.05
+          38.18
         ],
-        "pivot_shift": -1.86
+        "pivot_shift": -0.88
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -16004,13 +16004,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          553.35,
           551.98,
           548.15,
           547.48,
-          546.28,
-          547.37
+          546.28
         ],
-        "pivot_shift": -4.61
+        "pivot_shift": -7.07
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -16069,15 +16069,15 @@
         "width_pct": 0.962
       },
       "cpr_trend": {
-        "direction": "sideways",
+        "direction": "bearish",
         "pivots": [
+          170.46,
           169.21,
           166.34,
           165.06,
-          165.09,
-          165.37
+          165.09
         ],
-        "pivot_shift": -3.84
+        "pivot_shift": -5.37
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -16138,13 +16138,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          1348.87,
           1322.1,
           1353.17,
           1352.47,
-          1352.0,
-          1342.67
+          1352.0
         ],
-        "pivot_shift": 20.57
+        "pivot_shift": 3.13
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -16205,13 +16205,13 @@
       "cpr_trend": {
         "direction": "bullish",
         "pivots": [
+          1301.5,
           1281.6,
           1326.57,
           1371.57,
-          1387.97,
-          1413.67
+          1387.97
         ],
-        "pivot_shift": 132.07
+        "pivot_shift": 86.47
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -16270,15 +16270,15 @@
         "width_pct": 4.996
       },
       "cpr_trend": {
-        "direction": "sideways",
+        "direction": "bearish",
         "pivots": [
+          1666.5,
           1642.83,
           1623.97,
           1626.53,
-          1606.63,
-          1627.9
+          1606.63
         ],
-        "pivot_shift": -14.93
+        "pivot_shift": -59.87
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -16339,13 +16339,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          3387.0,
           3356.53,
           3334.7,
           3351.63,
-          3330.87,
-          3299.57
+          3330.87
         ],
-        "pivot_shift": -56.96
+        "pivot_shift": -56.13
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -16406,13 +16406,13 @@
       "cpr_trend": {
         "direction": "sideways",
         "pivots": [
+          2438.53,
           2449.7,
           2424.73,
           2424.6,
-          2431.43,
-          2434.33
+          2431.43
         ],
-        "pivot_shift": -15.37
+        "pivot_shift": -7.1
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -16473,13 +16473,13 @@
       "cpr_trend": {
         "direction": "sideways",
         "pivots": [
+          2363.83,
           2376.07,
           2385.83,
           2380.7,
-          2370.1,
-          2411.77
+          2370.1
         ],
-        "pivot_shift": 35.7
+        "pivot_shift": 6.27
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -16538,15 +16538,15 @@
         "width_pct": 6.248
       },
       "cpr_trend": {
-        "direction": "bearish",
+        "direction": "sideways",
         "pivots": [
+          12372.33,
           12670.0,
           12371.67,
           12152.67,
-          12162.67,
-          11729.67
+          12162.67
         ],
-        "pivot_shift": -940.33
+        "pivot_shift": -209.66
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -16605,15 +16605,15 @@
         "width_pct": 6.188
       },
       "cpr_trend": {
-        "direction": "bearish",
+        "direction": "sideways",
         "pivots": [
+          98.0,
           99.65,
           99.38,
           98.47,
-          99.01,
-          98.73
+          99.01
         ],
-        "pivot_shift": -0.92
+        "pivot_shift": 1.01
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -16674,13 +16674,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          624.32,
           623.85,
           620.6,
           613.35,
-          601.35,
-          603.27
+          601.35
         ],
-        "pivot_shift": -20.58
+        "pivot_shift": -22.97
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -16739,15 +16739,15 @@
         "width_pct": 3.322
       },
       "cpr_trend": {
-        "direction": "bearish",
+        "direction": "sideways",
         "pivots": [
+          4651.0,
           4730.17,
           4661.53,
           4662.9,
-          4619.3,
-          4589.23
+          4619.3
         ],
-        "pivot_shift": -140.94
+        "pivot_shift": -31.7
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -16806,15 +16806,15 @@
         "width_pct": 2.505
       },
       "cpr_trend": {
-        "direction": "bearish",
+        "direction": "sideways",
         "pivots": [
+          1754.33,
           1757.7,
           1740.47,
           1769.73,
-          1759.0,
-          1753.93
+          1759.0
         ],
-        "pivot_shift": -3.77
+        "pivot_shift": 4.67
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -16873,15 +16873,15 @@
         "width_pct": 2.718
       },
       "cpr_trend": {
-        "direction": "bearish",
+        "direction": "sideways",
         "pivots": [
+          3574.17,
           3578.57,
           3530.73,
           3546.6,
-          3498.1,
-          3489.83
+          3498.1
         ],
-        "pivot_shift": -88.74
+        "pivot_shift": -76.07
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -16942,13 +16942,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          395.77,
           391.02,
           383.45,
           382.13,
-          375.63,
-          371.12
+          375.63
         ],
-        "pivot_shift": -19.9
+        "pivot_shift": -20.14
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -17007,15 +17007,15 @@
         "width_pct": 0.403
       },
       "cpr_trend": {
-        "direction": "sideways",
+        "direction": "bullish",
         "pivots": [
+          1205.73,
           1214.5,
           1215.7,
           1223.47,
-          1186.7,
-          1173.3
+          1186.7
         ],
-        "pivot_shift": -41.2
+        "pivot_shift": -19.03
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -17076,13 +17076,13 @@
       "cpr_trend": {
         "direction": "bullish",
         "pivots": [
+          2798.67,
           2876.67,
           2910.3,
           2924.67,
-          2985.63,
-          2996.2
+          2985.63
         ],
-        "pivot_shift": 119.53
+        "pivot_shift": 186.96
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -17143,13 +17143,13 @@
       "cpr_trend": {
         "direction": "bullish",
         "pivots": [
+          815.8,
           821.98,
           832.62,
           832.95,
-          824.82,
-          835.78
+          824.82
         ],
-        "pivot_shift": 13.8
+        "pivot_shift": 9.02
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -17208,15 +17208,15 @@
         "width_pct": 1.329
       },
       "cpr_trend": {
-        "direction": "sideways",
+        "direction": "bearish",
         "pivots": [
+          1447.4,
           1443.07,
           1440.13,
           1469.47,
-          1449.27,
-          1490.67
+          1449.27
         ],
-        "pivot_shift": 47.6
+        "pivot_shift": 1.87
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -17277,13 +17277,13 @@
       "cpr_trend": {
         "direction": "sideways",
         "pivots": [
+          1284.2,
           1286.87,
           1273.2,
           1267.37,
-          1270.6,
-          1279.1
+          1270.6
         ],
-        "pivot_shift": -7.77
+        "pivot_shift": -13.6
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -17342,15 +17342,15 @@
         "width_pct": 7.518
       },
       "cpr_trend": {
-        "direction": "sideways",
+        "direction": "bearish",
         "pivots": [
+          2311.17,
           2301.27,
           2254.07,
           2218.97,
-          2244.77,
-          2323.77
+          2244.77
         ],
-        "pivot_shift": 22.5
+        "pivot_shift": -66.4
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -17411,13 +17411,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          1393.7,
           1392.33,
           1391.6,
           1389.87,
-          1377.93,
-          1393.03
+          1377.93
         ],
-        "pivot_shift": 0.7
+        "pivot_shift": -15.77
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -17478,13 +17478,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          238.63,
           240.22,
           238.33,
           237.38,
-          234.34,
-          235.8
+          234.34
         ],
-        "pivot_shift": -4.42
+        "pivot_shift": -4.29
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -17545,13 +17545,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          6855.5,
           6843.33,
           6754.67,
           6639.0,
-          6600.0,
-          6585.17
+          6600.0
         ],
-        "pivot_shift": -258.16
+        "pivot_shift": -255.5
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -17612,13 +17612,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          366.48,
           364.27,
           358.58,
           354.87,
-          356.57,
-          352.25
+          356.57
         ],
-        "pivot_shift": -12.02
+        "pivot_shift": -9.91
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -17679,13 +17679,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          442.87,
           441.45,
           439.3,
           436.93,
-          428.88,
-          432.78
+          428.88
         ],
-        "pivot_shift": -8.67
+        "pivot_shift": -13.99
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -17746,13 +17746,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          186.71,
           185.91,
           185.9,
           182.96,
-          182.36,
-          180.56
+          182.36
         ],
-        "pivot_shift": -5.35
+        "pivot_shift": -4.35
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -17813,13 +17813,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          7159.17,
           7157.17,
           7107.67,
           7079.17,
-          7098.17,
-          7085.0
+          7098.17
         ],
-        "pivot_shift": -72.17
+        "pivot_shift": -61.0
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -17880,13 +17880,13 @@
       "cpr_trend": {
         "direction": "bullish",
         "pivots": [
+          1653.87,
           1658.3,
           1672.5,
           1673.0,
-          1673.57,
-          1694.23
+          1673.57
         ],
-        "pivot_shift": 35.93
+        "pivot_shift": 19.7
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -17947,13 +17947,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          3645.47,
           3829.63,
           3794.37,
           3714.17,
-          3666.6,
-          3665.83
+          3666.6
         ],
-        "pivot_shift": -163.8
+        "pivot_shift": 21.13
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -18012,15 +18012,15 @@
         "width_pct": 0.435
       },
       "cpr_trend": {
-        "direction": "sideways",
+        "direction": "bearish",
         "pivots": [
+          1432.07,
           1430.07,
           1423.87,
           1425.63,
-          1419.17,
-          1422.97
+          1419.17
         ],
-        "pivot_shift": -7.1
+        "pivot_shift": -12.9
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -18081,13 +18081,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          3299.53,
           3316.87,
           3256.8,
           3231.3,
-          3169.83,
-          3157.17
+          3169.83
         ],
-        "pivot_shift": -159.7
+        "pivot_shift": -129.7
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -18148,13 +18148,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          2313.63,
           2300.47,
           2262.07,
           2263.83,
-          2250.37,
-          2239.1
+          2250.37
         ],
-        "pivot_shift": -61.37
+        "pivot_shift": -63.26
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -18215,13 +18215,13 @@
       "cpr_trend": {
         "direction": "bullish",
         "pivots": [
+          23.91,
           24.06,
           24.14,
           24.2,
-          24.07,
-          24.26
+          24.07
         ],
-        "pivot_shift": 0.2
+        "pivot_shift": 0.16
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -18282,13 +18282,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          517.27,
           522.58,
           519.07,
           518.58,
-          505.73,
-          501.6
+          505.73
         ],
-        "pivot_shift": -20.98
+        "pivot_shift": -11.54
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -18347,15 +18347,15 @@
         "width_pct": 1.206
       },
       "cpr_trend": {
-        "direction": "bearish",
+        "direction": "sideways",
         "pivots": [
+          24.52,
           24.7,
           24.72,
           24.38,
-          24.24,
-          24.1
+          24.24
         ],
-        "pivot_shift": -0.6
+        "pivot_shift": -0.28
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -18414,15 +18414,15 @@
         "width_pct": 1.942
       },
       "cpr_trend": {
-        "direction": "bearish",
+        "direction": "sideways",
         "pivots": [
+          301.57,
           305.37,
           306.7,
           306.5,
-          304.97,
-          301.87
+          304.97
         ],
-        "pivot_shift": -3.5
+        "pivot_shift": 3.4
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -18483,13 +18483,13 @@
       "cpr_trend": {
         "direction": "sideways",
         "pivots": [
+          804.05,
           810.88,
           808.93,
           812.27,
-          810.13,
-          818.72
+          810.13
         ],
-        "pivot_shift": 7.84
+        "pivot_shift": 6.08
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -18548,15 +18548,15 @@
         "width_pct": 1.283
       },
       "cpr_trend": {
-        "direction": "bearish",
+        "direction": "sideways",
         "pivots": [
+          939.9,
           949.87,
           970.45,
           963.13,
-          962.62,
-          960.55
+          962.62
         ],
-        "pivot_shift": 10.68
+        "pivot_shift": 22.72
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -18617,13 +18617,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          225.3,
           224.24,
           217.62,
           215.05,
-          214.54,
-          214.59
+          214.54
         ],
-        "pivot_shift": -9.65
+        "pivot_shift": -10.76
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -18684,13 +18684,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          144.25,
           143.99,
           143.07,
           142.16,
-          141.01,
-          142.54
+          141.01
         ],
-        "pivot_shift": -1.45
+        "pivot_shift": -3.24
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -18751,13 +18751,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          142.18,
           141.14,
           138.0,
           136.75,
-          135.42,
-          137.12
+          135.42
         ],
-        "pivot_shift": -4.02
+        "pivot_shift": -6.76
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -18818,13 +18818,13 @@
       "cpr_trend": {
         "direction": "bullish",
         "pivots": [
+          1561.33,
           1603.1,
           1660.4,
           1642.6,
-          1668.07,
-          1706.03
+          1668.07
         ],
-        "pivot_shift": 102.93
+        "pivot_shift": 106.74
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -18883,15 +18883,15 @@
         "width_pct": 1.523
       },
       "cpr_trend": {
-        "direction": "bullish",
+        "direction": "sideways",
         "pivots": [
+          209.33,
           209.11,
           207.0,
           213.8,
-          215.55,
-          217.25
+          215.55
         ],
-        "pivot_shift": 8.14
+        "pivot_shift": 6.22
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -18952,13 +18952,13 @@
       "cpr_trend": {
         "direction": "bearish",
         "pivots": [
+          137.02,
           138.22,
           136.09,
           135.5,
-          134.88,
-          135.2
+          134.88
         ],
-        "pivot_shift": -3.02
+        "pivot_shift": -2.14
       },
       "virgin_cpr": {
         "is_virgin": true,
@@ -19084,15 +19084,15 @@
         "width_pct": 5.368
       },
       "cpr_trend": {
-        "direction": "bearish",
+        "direction": "sideways",
         "pivots": [
+          178.98,
           179.07,
           178.22,
           178.28,
-          175.06,
-          174.15
+          175.06
         ],
-        "pivot_shift": -4.92
+        "pivot_shift": -3.92
       },
       "virgin_cpr": {
         "is_virgin": true,
